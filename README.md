@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-    <img alt="Ghost of Tsushima Header" src="./assets/header-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=tsushima">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=tsushima">
+    <img alt="Ghost of Tsushima Header" src="./assets/header-dark.svg?v=tsushima" width="100%">
   </picture>
 </p>
 
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="divider" />
+  <img src="./assets/divider.svg?v=tsushima" width="100%" alt="divider" />
 </p>
 
 ### `$ cat ~/scroll.yml`
@@ -32,7 +32,7 @@ status: "learning, building, shipping"
 ```
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="divider" />
+  <img src="./assets/divider.svg?v=tsushima" width="100%" alt="divider" />
 </p>
 
 ### `$ ./pacman --tsushima-run`
@@ -46,7 +46,7 @@ status: "learning, building, shipping"
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="divider" />
+  <img src="./assets/divider.svg?v=tsushima" width="100%" alt="divider" />
 </p>
 
 ### `$ gh stats --legend`
@@ -60,7 +60,7 @@ status: "learning, building, shipping"
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="divider" />
+  <img src="./assets/divider.svg?v=tsushima" width="100%" alt="divider" />
 </p>
 
 ### `$ ping --connect`
