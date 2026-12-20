@@ -1,41 +1,60 @@
 <svg fill="none" viewBox="0 0 860 220" width="860" height="220" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07090f"/>
-      <stop offset="55%" stop-color="#0b1020"/>
-      <stop offset="100%" stop-color="#110b22"/>
+      <stop offset="0%" stop-color="#040806"/>
+      <stop offset="50%" stop-color="#07120c"/>
+      <stop offset="100%" stop-color="#030705"/>
     </linearGradient>
-    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff"/>
-      <stop offset="50%" stop-color="#7c5cff"/>
-      <stop offset="100%" stop-color="#ff2e97"/>
+    <linearGradient id="doomGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff88"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e5f5ec"/>
+      <stop offset="50%" stop-color="#9ca3af"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="armorEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="35%" stop-color="#00ff88"/>
+      <stop offset="65%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#374151"/>
     </linearGradient>
     <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00ff88" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00f0ff" stroke-opacity="0.06" stroke-width="1"/>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#059669" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hexGrid" width="32" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 32 7 L 32 21 L 16 28 L 0 21 L 0 7 Z" fill="none" stroke="#10b981" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
     <clipPath id="clipType1">
-      <rect x="44" y="64" height="36" width="0">
-        <animate attributeName="width" values="0;0;520;520" keyTimes="0;0.08;0.42;1" dur="5.5s" repeatCount="indefinite"/>
+      <rect x="44" y="64" height="30" width="0">
+        <animate attributeName="width" values="0;0;520;520" keyTimes="0;0.08;0.42;1" dur="5.8s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
     <clipPath id="clipType2">
       <rect x="44" y="138" height="28" width="0">
-        <animate attributeName="width" values="0;0;680;680" keyTimes="0;0.45;0.82;1" dur="5.5s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="0;0;620;620" keyTimes="0;0.45;0.82;1" dur="5.8s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
   </defs>
 
   <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
-    .scan { animation: scanMove 4.2s linear infinite; }
+    .hud { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .scan { animation: scanMove 4.6s linear infinite; }
     .blink { animation: cursorBlink 0.9s steps(1, end) infinite; }
-    .pulse { animation: statusPulse 2s ease-in-out infinite; }
-    .glow-line { stroke-dasharray: 180 680; animation: borderRun 5s linear infinite; }
+    .pulse { animation: statusPulse 2.1s ease-in-out infinite; }
+    .glow-line { stroke-dasharray: 200 660; animation: borderRun 4.8s linear infinite; }
+    .spin-slow { transform-origin: 735px 128px; animation: spin 18s linear infinite; }
+    .spin-rev { transform-origin: 735px 128px; animation: spinRev 11s linear infinite; }
     @keyframes scanMove {
       0% { transform: translateY(-40px); }
       100% { transform: translateY(220px); }
@@ -46,69 +65,96 @@
     }
     @keyframes statusPulse {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
+      50% { opacity: 0.3; }
     }
     @keyframes borderRun {
       0% { stroke-dashoffset: 0; }
       100% { stroke-dashoffset: -860; }
     }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
   </style>
 
-  <!-- Outer card -->
-  <rect x="1" y="1" width="858" height="218" rx="12" fill="url(#bg)" stroke="#1e2a4a" stroke-width="1.5"/>
-  <rect x="1" y="1" width="858" height="218" rx="12" fill="url(#grid)"/>
+  <!-- Outer obsidian armor card -->
+  <rect x="1" y="1" width="858" height="218" rx="12" fill="url(#bg)" stroke="#1f3b2c" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="218" rx="12" fill="url(#hexGrid)"/>
 
-  <!-- Animated neon sweep along top edge -->
-  <line x1="16" y1="2" x2="844" y2="2" stroke="url(#neon)" stroke-width="2.5" stroke-linecap="round" class="glow-line"/>
+  <!-- Ambient emerald core glow -->
+  <circle cx="735" cy="128" r="120" fill="url(#coreGlow)"/>
 
-  <!-- Scanline overlay -->
-  <rect x="2" y="0" width="856" height="38" fill="url(#scanGrad)" class="scan"/>
+  <!-- Animated emerald energy sweep along top & bottom edges -->
+  <line x1="20" y1="2" x2="840" y2="2" stroke="url(#doomGreen)" stroke-width="2.5" stroke-linecap="round" class="glow-line"/>
+  <line x1="20" y1="218" x2="840" y2="218" stroke="url(#armorEdge)" stroke-width="1.5" stroke-opacity="0.6"/>
 
-  <!-- Terminal top bar -->
-  <circle cx="28" cy="24" r="5" fill="#ff5f56"/>
-  <circle cx="46" cy="24" r="5" fill="#ffbd2e"/>
-  <circle cx="64" cy="24" r="5" fill="#27c93f"/>
-  <text x="90" y="28" fill="#6b7a99" font-size="12" class="mono">zsh — VanshGarg1403@github:~ — 80x24</text>
+  <!-- Scan wave -->
+  <rect x="2" y="0" width="856" height="34" fill="url(#scanGrad)" class="scan"/>
 
-  <!-- Live status badge -->
-  <circle cx="754" cy="24" r="4" fill="#00f5a0" class="pulse"/>
-  <text x="765" y="28" fill="#00f5a0" font-size="11" font-weight="600" letter-spacing="1" class="mono">ONLINE</text>
+  <!-- Top Latverian HUD bar -->
+  <rect x="1" y="1" width="858" height="40" rx="12" fill="#060f0a" fill-opacity="0.9"/>
+  <line x1="1" y1="41" x2="859" y2="41" stroke="#183827" stroke-width="1"/>
+  <polygon points="24,16 32,16 36,22 32,28 24,28 20,22" fill="none" stroke="#00ff88" stroke-width="1.5"/>
+  <circle cx="28" cy="22" r="2.2" fill="#00ff88" class="pulse"/>
+  <text x="48" y="26" fill="#6ee7b7" font-size="11.5" font-weight="600" letter-spacing="1.4" class="hud">LATVERIA.NODE // VanshGarg1403</text>
 
-  <!-- Divider under title bar -->
-  <line x1="1" y1="42" x2="859" y2="42" stroke="#1b2540" stroke-width="1"/>
+  <!-- Active status beacon -->
+  <circle cx="722" cy="22" r="3.8" fill="#00ff88" class="pulse"/>
+  <text x="733" y="26" fill="#00ff88" font-size="11" font-weight="700" letter-spacing="1.2" class="hud">DOOMSDAY</text>
 
-  <!-- Corner HUD brackets -->
-  <path d="M 18 196 L 18 206 L 28 206" fill="none" stroke="#00f0ff" stroke-width="1.5" stroke-opacity="0.7"/>
-  <path d="M 842 196 L 842 206 L 832 206" fill="none" stroke="#ff2e97" stroke-width="1.5" stroke-opacity="0.7"/>
+  <!-- Corner armor brackets -->
+  <path d="M 16 184 L 16 204 L 36 204" fill="none" stroke="#00ff88" stroke-width="1.8" stroke-opacity="0.8"/>
+  <path d="M 844 184 L 844 204 L 824 204" fill="none" stroke="#6ee7b7" stroke-width="1.8" stroke-opacity="0.7"/>
+
+  <!-- Drifting emerald embers -->
+  <circle cx="612" cy="192" r="1.6" fill="#00ff88" opacity="0.7">
+    <animate attributeName="cy" values="200;65" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.85;0" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="645" cy="170" r="1.2" fill="#6ee7b7" opacity="0.6">
+    <animate attributeName="cy" values="208;80" dur="5.1s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.75;0" dur="5.1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="812" cy="180" r="1.5" fill="#00ff88" opacity="0.6">
+    <animate attributeName="cy" values="206;72" dur="3.9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="3.9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Right-side arcane reactor / Doom emblem ring -->
+  <g>
+    <circle cx="735" cy="128" r="58" fill="none" stroke="#10b981" stroke-opacity="0.28" stroke-width="1.2"/>
+    <g class="spin-slow">
+      <circle cx="735" cy="128" r="50" fill="none" stroke="#00ff88" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="14 8 4 8"/>
+      <polygon points="735,76 742,88 728,88" fill="#00ff88" fill-opacity="0.7"/>
+      <polygon points="735,180 742,168 728,168" fill="#00ff88" fill-opacity="0.7"/>
+    </g>
+    <g class="spin-rev">
+      <polygon points="735,92 766,110 766,146 735,164 704,146 704,110" fill="none" stroke="#6ee7b7" stroke-opacity="0.55" stroke-width="1.3"/>
+      <polygon points="735,98 761,143 709,143" fill="none" stroke="#00ff88" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+    <circle cx="735" cy="128" r="11" fill="#04150c" stroke="#00ff88" stroke-width="1.6"/>
+    <text x="735" y="132" text-anchor="middle" fill="#00ff88" font-size="11" font-weight="800" class="hud">D</text>
+  </g>
 
   <!-- Prompt 1 -->
-  <text x="44" y="88" font-size="18" class="mono" fill="#00f0ff">$</text>
+  <text x="44" y="84" font-size="13.5" font-weight="600" letter-spacing="1.2" class="hud" fill="#00ff88">&gt;</text>
   <g clip-path="url(#clipType1)">
-    <text x="64" y="88" font-size="18" class="mono" fill="#e6edf3">whoami --verbose</text>
+    <text x="62" y="84" font-size="13.5" font-weight="600" letter-spacing="1.2" class="hud" fill="#86efac">DOOMSDAY PROTOCOL // INITIALIZED</text>
   </g>
 
-  <!-- Main name -->
-  <text x="44" y="128" font-size="34" font-weight="800" class="mono" fill="url(#neon)" letter-spacing="0.5">Vansh Garg</text>
+  <!-- Main name (metallic steel) -->
+  <text x="44" y="129" font-size="40" font-weight="900" class="title" fill="url(#steel)" letter-spacing="1.5">VANSH GARG</text>
 
-  <!-- Prompt 2 (role) -->
+  <!-- Subtitle -->
   <g clip-path="url(#clipType2)">
-    <text x="44" y="160" font-size="15" class="mono" fill="#9fb0d0">&gt; Compiling worlds in code  |  Game Dev &amp; AI  |  Open Source</text>
+    <text x="44" y="160" font-size="14" class="hud" fill="#9fb8aa">Compiling worlds in code  •  Game Dev &amp; AI  •  Open Source</text>
   </g>
-  <rect x="44" y="176" width="10" height="16" fill="#00f0ff" class="blink"/>
-  <text x="62" y="189" font-size="12" class="mono" fill="#566789">[CTRL+C to exit reality]</text>
 
-  <!-- Decorative right-side telemetry -->
-  <g transform="translate(655, 72)" class="mono" font-size="11">
-    <rect x="0" y="0" width="175" height="92" rx="6" fill="#0b1224" fill-opacity="0.85" stroke="#1e2d52" stroke-width="1"/>
-    <text x="12" y="20" fill="#7c5cff" font-weight="700">SYS.TELEMETRY</text>
-    <text x="12" y="40" fill="#6b7a99">MODE</text>
-    <text x="163" y="40" fill="#00f0ff" text-anchor="end">BUILD</text>
-    <text x="12" y="58" fill="#6b7a99">CAFFEINE</text>
-    <rect x="78" y="49" width="85" height="8" rx="4" fill="#18233d"/>
-    <rect x="78" y="49" width="66" height="8" rx="4" fill="url(#neon)">
-      <animate attributeName="width" values="54;78;62;72;54" dur="3.8s" repeatCount="indefinite"/>
-    </rect>
-    <text x="12" y="78" fill="#6b7a99">STATUS</text>
-    <text x="163" y="78" fill="#00f5a0" text-anchor="end">SHIPPING</text>
-  </g>
+  <!-- Cursor line -->
+  <rect x="44" y="177" width="9" height="15" fill="#00ff88" class="blink"/>
+  <text x="61" y="189" font-size="11" letter-spacing="0.8" class="hud" fill="#4b6b59">SYSTEMS ARMED // READY TO SHIP</text>
 </svg>

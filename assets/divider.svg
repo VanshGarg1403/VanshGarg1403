@@ -1,15 +1,15 @@
 <svg fill="none" viewBox="0 0 860 20" width="860" height="20" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
-      <stop offset="40%" stop-color="#00f0ff" stop-opacity="0.95"/>
-      <stop offset="60%" stop-color="#7c5cff" stop-opacity="1"/>
-      <stop offset="80%" stop-color="#ff2e97" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#ff2e97" stop-opacity="0"/>
+    <linearGradient id="doomPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#059669" stop-opacity="0.9"/>
+      <stop offset="52%" stop-color="#00ff88" stop-opacity="1"/>
+      <stop offset="68%" stop-color="#d1fae5" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00ff88" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <line x1="0" y1="10" x2="860" y2="10" stroke="#7c5cff" stroke-opacity="0.22" stroke-width="1"/>
-  <rect x="-240" y="8.5" width="240" height="3" rx="1.5" fill="url(#pulse)">
-    <animate attributeName="x" from="-240" to="860" dur="3.4s" repeatCount="indefinite"/>
+  <line x1="0" y1="10" x2="860" y2="10" stroke="#10b981" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="-260" y="8.5" width="260" height="3" rx="1.5" fill="url(#doomPulse)">
+    <animate attributeName="x" from="-260" to="860" dur="3.2s" repeatCount="indefinite"/>
   </rect>
 </svg>

@@ -2,21 +2,21 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-    <img alt="Terminal Header" src="./assets/header-dark.svg" width="100%">
+    <img alt="Doomsday Protocol Header" src="./assets/header-dark.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VanshGarg1403&label=SIGNAL_HITS&color=7c5cff&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/STATUS-BUILDING-00f5a0?style=flat-square&labelColor=0b1020" alt="Status" />
-  <img src="https://img.shields.io/badge/MODE-DARK_TERMINAL-00f0ff?style=flat-square&labelColor=0b1020" alt="Mode" />
+  <img src="https://komarev.com/ghpvc/?username=VanshGarg1403&label=SIGNAL_HITS&color=059669&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/PROTOCOL-DOOMSDAY-00ff88?style=flat-square&labelColor=060d09" alt="Protocol Doomsday" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-10b981?style=flat-square&labelColor=060d09" alt="Status Building" />
 </p>
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </p>
 
-### `$ cat ~/profile.yml`
+### `$ cat ~/dossier.yml`
 
 ```yaml
 user: Vansh Garg
@@ -35,7 +35,7 @@ status: "learning, building, shipping"
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </p>
 
-### `$ ./pacman --eat-contributions`
+### `$ ./pacman --doomsday-run`
 
 <p align="center">
   <picture>
@@ -49,13 +49,13 @@ status: "learning, building, shipping"
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </p>
 
-### `$ gh stats --me`
+### `$ gh stats --dossier`
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=0b1020&title_color=00f0ff&icon_color=ff2e97&text_color=c9d1d9&ring_color=7c5cff">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=f6f8fc&title_color=6d28d9&icon_color=db2777&text_color=0f172a&ring_color=0284c7">
-    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=0b1020&title_color=00f0ff&icon_color=ff2e97&text_color=c9d1d9&ring_color=7c5cff" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=060d09&title_color=00ff88&icon_color=10b981&text_color=d1fae5&ring_color=34d399">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=f3f7f4&title_color=047857&icon_color=059669&text_color=0f172a&ring_color=10b981">
+    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=060d09&title_color=00ff88&icon_color=10b981&text_color=d1fae5&ring_color=34d399" height="165">
   </picture>
 </p>
 
@@ -66,8 +66,8 @@ status: "learning, building, shipping"
 ### `$ ping --connect`
 
 <p align="center">
-  <a href="https://github.com/VanshGarg1403"><img src="https://img.shields.io/badge/GITHUB-0b1020?style=for-the-badge&logo=github&logoColor=00f0ff" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/vansh-garg-125170360"><img src="https://img.shields.io/badge/LINKEDIN-0b1020?style=for-the-badge&logo=linkedin&logoColor=7c5cff" alt="LinkedIn" /></a>
+  <a href="https://github.com/VanshGarg1403"><img src="https://img.shields.io/badge/GITHUB-060d09?style=for-the-badge&logo=github&logoColor=00ff88" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/vansh-garg-125170360"><img src="https://img.shields.io/badge/LINKEDIN-060d09?style=for-the-badge&logo=linkedin&logoColor=34d399" alt="LinkedIn" /></a>
 </p>
 
-<p align="center"><sub><code>EOF</code> — thanks for inspecting the signal.</sub></p>
+<p align="center"><sub><code>EOF</code> — all systems report to Doom.</sub></p>
