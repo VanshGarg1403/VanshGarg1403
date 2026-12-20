@@ -45,8 +45,6 @@ status: "learning, building, shipping"
   </picture>
 </p>
 
-<p align="center"><sub>Runs daily via GitHub Actions — replaces the classic snake with Pac-Man.</sub></p>
-
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </p>
