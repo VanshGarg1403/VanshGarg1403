@@ -1,22 +1,22 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=tsushima">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=tsushima">
-    <img alt="Ghost of Tsushima Header" src="./assets/header-dark.svg?v=tsushima" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=cyberpunk">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=cyberpunk">
+    <img alt="Terminal Header" src="./assets/header-dark.svg?v=cyberpunk" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VanshGarg1403&label=SIGNAL_HITS&color=b91c1c&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/WIND-GUIDING-ef4444?style=flat-square&labelColor=110d12" alt="Guiding Wind" />
-  <img src="https://img.shields.io/badge/STATUS-BUILDING-d4a843?style=flat-square&labelColor=110d12" alt="Status Building" />
+  <img src="https://komarev.com/ghpvc/?username=VanshGarg1403&label=SIGNAL_HITS&color=7c5cff&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-00f5a0?style=flat-square&labelColor=0b1020" alt="Status" />
+  <img src="https://img.shields.io/badge/MODE-DARK_TERMINAL-00f0ff?style=flat-square&labelColor=0b1020" alt="Mode" />
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg?v=tsushima" width="100%" alt="divider" />
+  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
 </p>
 
-### `$ cat ~/scroll.yml`
+### `$ cat ~/profile.yml`
 
 ```yaml
 user: Vansh Garg
@@ -32,10 +32,10 @@ status: "learning, building, shipping"
 ```
 
 <p align="center">
-  <img src="./assets/divider.svg?v=tsushima" width="100%" alt="divider" />
+  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
 </p>
 
-### `$ ./pacman --tsushima-run`
+### `$ ./pacman --eat-contributions`
 
 <p align="center">
   <picture>
@@ -46,28 +46,28 @@ status: "learning, building, shipping"
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg?v=tsushima" width="100%" alt="divider" />
+  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
 </p>
 
-### `$ gh stats --legend`
+### `$ gh stats --me`
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=110d12&title_color=ef4444&icon_color=d4a843&text_color=f4efe6&ring_color=dc2626">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=faf6ee&title_color=b91c1c&icon_color=b4832b&text_color=1c1917&ring_color=dc2626">
-    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=110d12&title_color=ef4444&icon_color=d4a843&text_color=f4efe6&ring_color=dc2626" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=0b1020&title_color=00f0ff&icon_color=ff2e97&text_color=c9d1d9&ring_color=7c5cff">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=f6f8fc&title_color=6d28d9&icon_color=db2777&text_color=0f172a&ring_color=0284c7">
+    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=VanshGarg1403&show_icons=true&hide_border=true&bg_color=0b1020&title_color=00f0ff&icon_color=ff2e97&text_color=c9d1d9&ring_color=7c5cff" height="165">
   </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg?v=tsushima" width="100%" alt="divider" />
+  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
 </p>
 
 ### `$ ping --connect`
 
 <p align="center">
-  <a href="https://github.com/VanshGarg1403"><img src="https://img.shields.io/badge/GITHUB-110d12?style=for-the-badge&logo=github&logoColor=f4efe6" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/vansh-garg-125170360"><img src="https://img.shields.io/badge/LINKEDIN-110d12?style=for-the-badge&logo=linkedin&logoColor=d4a843" alt="LinkedIn" /></a>
+  <a href="https://github.com/VanshGarg1403"><img src="https://img.shields.io/badge/GITHUB-0b1020?style=for-the-badge&logo=github&logoColor=00f0ff" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/vansh-garg-125170360"><img src="https://img.shields.io/badge/LINKEDIN-0b1020?style=for-the-badge&logo=linkedin&logoColor=7c5cff" alt="LinkedIn" /></a>
 </p>
 
-<p align="center"><sub><code>EOF</code> — follow the guiding wind.</sub></p>
+<p align="center"><sub><code>EOF</code> — thanks for inspecting the signal.</sub></p>
