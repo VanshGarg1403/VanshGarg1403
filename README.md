@@ -63,6 +63,30 @@ status: "learning, building, shipping"
   <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
 </p>
 
+### `$ gh pr list --state merged --author @me`
+
+<!-- MERGED_PRS_START -->
+| Repo | PR | Merged |
+| :--- | :--- | :---: |
+| `openMF/web-app` | [#4788 WEB-1925: Handle null and undefined values in Commons.dynamicSort](https://github.com/openMF/web-app/pull/4788) | `2026-12-26` |
+| `openMF/web-app` | [#4772 WEB-1912: Handle null and empty string in rangeValidator](https://github.com/openMF/web-app/pull/4772) | `2026-12-26` |
+| `openMF/web-app` | [#4752 WEB-1888: Invalidate FindPipe lookup cache on in-place array mutations](https://github.com/openMF/web-app/pull/4752) | `2026-12-26` |
+| `fossasia/visdom` | [#2315 fix: accept torch tensors and 0-d numpy cells in table() and html_table()](https://github.com/fossasia/visdom/pull/2315) | `2026-12-26` |
+| `openMF/web-app` | [#4747 WEB-1885: Reuse PasswordsUtility.confirmPassword in ChangePasswordDialogComponent](https://github.com/openMF/web-app/pull/4747) | `2026-12-25` |
+| `openMF/web-app` | [#4725 WEB-1824: Prevent duplicate subscriptions in confirmPassword validator](https://github.com/openMF/web-app/pull/4725) | `2026-12-24` |
+| `Submitty/Submitty` | [#13777 [Bugfix:TAGrading] Fix auto-expand rows](https://github.com/Submitty/Submitty/pull/13777) | `2026-12-14` |
+| `xDarkPhoneix/Git-GitHub-Assignment` | [#411 Part 2 (s157): cherry-pick commits and add to class page](https://github.com/xDarkPhoneix/Git-GitHub-Assignment/pull/411) | `2026-12-12` |
+| `xDarkPhoneix/Git-GitHub-Assignment` | [#410 Part 1 (s157): add name, fix bug, revert commit](https://github.com/xDarkPhoneix/Git-GitHub-Assignment/pull/410) | `2026-12-11` |
+| `ritankarsaha/AgentReplay` | [#191 feat(redaction): add Redaction v2 and redact-check CLI (#112)](https://github.com/ritankarsaha/AgentReplay/pull/191) | `2026-12-05` |
+| `ritankarsaha/AgentReplay` | [#170 fix(web): model DST transitions in hourly dashboard windows](https://github.com/ritankarsaha/AgentReplay/pull/170) | `2026-12-04` |
+
+<p align="center"><sub><a href="https://github.com/search?q=author%3AVanshGarg1403+is%3Apr+is%3Amerged&type=pullrequests">View all merged PRs on GitHub →</a></sub></p>
+<!-- MERGED_PRS_END -->
+
+<p align="center">
+  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+</p>
+
 ### `$ ping --connect`
 
 <p align="center">
