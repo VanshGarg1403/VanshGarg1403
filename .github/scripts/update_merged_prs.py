@@ -9,6 +9,7 @@ from pathlib import Path
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "VanshGarg1403")
 LIMIT = int(os.environ.get("MERGED_PR_LIMIT", "15"))
+EXCLUDE_REPOS = {"xDarkPhoneix/Git-GitHub-Assignment"}
 README_PATH = Path(__file__).resolve().parents[2] / "README.md"
 START_MARKER = "<!-- MERGED_PRS_START -->"
 END_MARKER = "<!-- MERGED_PRS_END -->"
@@ -33,6 +34,7 @@ def fetch_merged_prs() -> list[dict]:
     ]
     result = subprocess.run(cmd, capture_output=True, text=True, check=True)
     prs = json.loads(result.stdout)
+    prs = [pr for pr in prs if pr["repository"]["nameWithOwner"] not in EXCLUDE_REPOS]
     prs.sort(key=lambda pr: pr.get("closedAt") or "", reverse=True)
     return prs
 
