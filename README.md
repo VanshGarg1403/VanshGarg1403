@@ -68,6 +68,12 @@ status: "learning, building, shipping"
 <!-- MERGED_PRS_START -->
 | Repo | PR | Merged |
 | :--- | :--- | :---: |
+| `openMF/web-app` | [#4839 WEB-1972: Guard dialog dismiss results in CreateTaxGroupComponent](https://github.com/openMF/web-app/pull/4839) | `2026-12-28` |
+| `openMF/web-app` | [#4830 WEB-1953: Guard dialog dismiss results in ShareProductMarketPriceStepComponent](https://github.com/openMF/web-app/pull/4830) | `2026-12-27` |
+| `openMF/web-app` | [#4821 WEB-1954: Guard dialog dismiss results in RecurringDepositsAccountChargesStepComponent](https://github.com/openMF/web-app/pull/4821) | `2026-12-27` |
+| `fossasia/visdom` | [#2393 fix(server): ignore malformed or non-object socket messages in on_message](https://github.com/fossasia/visdom/pull/2393) | `2026-12-27` |
+| `openMF/web-app` | [#4809 WEB-1939: Guard dialog dismiss results in EntityNotesTabComponent](https://github.com/openMF/web-app/pull/4809) | `2026-12-27` |
+| `openMF/web-app` | [#4804 WEB-1938: Guard dialog dismiss results in fixed deposit ChargesTabComponent](https://github.com/openMF/web-app/pull/4804) | `2026-12-27` |
 | `openMF/web-app` | [#4788 WEB-1925: Handle null and undefined values in Commons.dynamicSort](https://github.com/openMF/web-app/pull/4788) | `2026-12-26` |
 | `openMF/web-app` | [#4772 WEB-1912: Handle null and empty string in rangeValidator](https://github.com/openMF/web-app/pull/4772) | `2026-12-26` |
 | `openMF/web-app` | [#4752 WEB-1888: Invalidate FindPipe lookup cache on in-place array mutations](https://github.com/openMF/web-app/pull/4752) | `2026-12-26` |
@@ -75,8 +81,6 @@ status: "learning, building, shipping"
 | `openMF/web-app` | [#4747 WEB-1885: Reuse PasswordsUtility.confirmPassword in ChangePasswordDialogComponent](https://github.com/openMF/web-app/pull/4747) | `2026-12-25` |
 | `openMF/web-app` | [#4725 WEB-1824: Prevent duplicate subscriptions in confirmPassword validator](https://github.com/openMF/web-app/pull/4725) | `2026-12-24` |
 | `Submitty/Submitty` | [#13777 [Bugfix:TAGrading] Fix auto-expand rows](https://github.com/Submitty/Submitty/pull/13777) | `2026-12-14` |
-| `ritankarsaha/AgentReplay` | [#191 feat(redaction): add Redaction v2 and redact-check CLI (#112)](https://github.com/ritankarsaha/AgentReplay/pull/191) | `2026-12-05` |
-| `ritankarsaha/AgentReplay` | [#170 fix(web): model DST transitions in hourly dashboard windows](https://github.com/ritankarsaha/AgentReplay/pull/170) | `2026-12-04` |
 
 <p align="center"><sub><a href="https://github.com/search?q=author%3AVanshGarg1403+is%3Apr+is%3Amerged&type=pullrequests">View all merged PRs on GitHub →</a></sub></p>
 <!-- MERGED_PRS_END -->
