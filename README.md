@@ -68,6 +68,12 @@ status: "learning, building, shipping"
 <!-- MERGED_PRS_START -->
 | Repo | PR | Merged |
 | :--- | :--- | :---: |
+| `openMF/web-app` | [#4873 WEB-2010: Guard missing dateFormat in CustomDateAdapter.parseCompactNumeric](https://github.com/openMF/web-app/pull/4873) | `2026-12-28` |
+| `openMF/web-app` | [#4871 WEB-2009: Revoke blob URLs and guard empty responses in loan receipt and center staff history](https://github.com/openMF/web-app/pull/4871) | `2026-12-28` |
+| `openMF/web-app` | [#4859 WEB-1996: Guard JSON.parse(localStorage) calls in SettingsService, SidenavComponent, and WebAppComponent](https://github.com/openMF/web-app/pull/4859) | `2026-12-28` |
+| `openMF/web-app` | [#4854 WEB-1982: Remove dead nestedMessage block and preserve top-level message in ErrorHandlerInterceptor](https://github.com/openMF/web-app/pull/4854) | `2026-12-28` |
+| `fossasia/visdom` | [#2499 fix(client): handle size-1 inputs in violin()](https://github.com/fossasia/visdom/pull/2499) | `2026-12-28` |
+| `openMF/web-app` | [#4847 WEB-1975: Fix Dates.language fallback for missing or malformed mifosXLanguage](https://github.com/openMF/web-app/pull/4847) | `2026-12-28` |
 | `openMF/web-app` | [#4839 WEB-1972: Guard dialog dismiss results in CreateTaxGroupComponent](https://github.com/openMF/web-app/pull/4839) | `2026-12-28` |
 | `openMF/web-app` | [#4830 WEB-1953: Guard dialog dismiss results in ShareProductMarketPriceStepComponent](https://github.com/openMF/web-app/pull/4830) | `2026-12-27` |
 | `openMF/web-app` | [#4821 WEB-1954: Guard dialog dismiss results in RecurringDepositsAccountChargesStepComponent](https://github.com/openMF/web-app/pull/4821) | `2026-12-27` |
@@ -77,10 +83,6 @@ status: "learning, building, shipping"
 | `openMF/web-app` | [#4788 WEB-1925: Handle null and undefined values in Commons.dynamicSort](https://github.com/openMF/web-app/pull/4788) | `2026-12-26` |
 | `openMF/web-app` | [#4772 WEB-1912: Handle null and empty string in rangeValidator](https://github.com/openMF/web-app/pull/4772) | `2026-12-26` |
 | `openMF/web-app` | [#4752 WEB-1888: Invalidate FindPipe lookup cache on in-place array mutations](https://github.com/openMF/web-app/pull/4752) | `2026-12-26` |
-| `fossasia/visdom` | [#2315 fix: accept torch tensors and 0-d numpy cells in table() and html_table()](https://github.com/fossasia/visdom/pull/2315) | `2026-12-26` |
-| `openMF/web-app` | [#4747 WEB-1885: Reuse PasswordsUtility.confirmPassword in ChangePasswordDialogComponent](https://github.com/openMF/web-app/pull/4747) | `2026-12-25` |
-| `openMF/web-app` | [#4725 WEB-1824: Prevent duplicate subscriptions in confirmPassword validator](https://github.com/openMF/web-app/pull/4725) | `2026-12-24` |
-| `Submitty/Submitty` | [#13777 [Bugfix:TAGrading] Fix auto-expand rows](https://github.com/Submitty/Submitty/pull/13777) | `2026-12-14` |
 
 <p align="center"><sub><a href="https://github.com/search?q=author%3AVanshGarg1403+is%3Apr+is%3Amerged&type=pullrequests">View all merged PRs on GitHub →</a></sub></p>
 <!-- MERGED_PRS_END -->
