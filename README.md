@@ -68,6 +68,11 @@ status: "learning, building, shipping"
 <!-- MERGED_PRS_START -->
 | Repo | PR | Merged |
 | :--- | :--- | :---: |
+| `openMF/web-app` | [#4930 WEB-2069: Guard JSON.parse storage reads in AuthenticationService](https://github.com/openMF/web-app/pull/4930) | `2026-12-29` |
+| `ritankarsaha/AgentReplay` | [#186 feat: add tool sandbox mode for replay (#157)](https://github.com/ritankarsaha/AgentReplay/pull/186) | `2026-12-29` |
+| `openMF/web-app` | [#4921 WEB-2011: Reuse downloadBlob and guard empty responses in ViewBulkImportComponent](https://github.com/openMF/web-app/pull/4921) | `2026-12-29` |
+| `fossasia/visdom` | [#2439 fix: accept single-element torch tensors in update_image_slider()](https://github.com/fossasia/visdom/pull/2439) | `2026-12-29` |
+| `fossasia/visdom` | [#2523 fix(client): validate vertex indices in 3D mesh()](https://github.com/fossasia/visdom/pull/2523) | `2026-12-29` |
 | `openMF/web-app` | [#4873 WEB-2010: Guard missing dateFormat in CustomDateAdapter.parseCompactNumeric](https://github.com/openMF/web-app/pull/4873) | `2026-12-28` |
 | `openMF/web-app` | [#4871 WEB-2009: Revoke blob URLs and guard empty responses in loan receipt and center staff history](https://github.com/openMF/web-app/pull/4871) | `2026-12-28` |
 | `openMF/web-app` | [#4859 WEB-1996: Guard JSON.parse(localStorage) calls in SettingsService, SidenavComponent, and WebAppComponent](https://github.com/openMF/web-app/pull/4859) | `2026-12-28` |
@@ -78,11 +83,6 @@ status: "learning, building, shipping"
 | `openMF/web-app` | [#4830 WEB-1953: Guard dialog dismiss results in ShareProductMarketPriceStepComponent](https://github.com/openMF/web-app/pull/4830) | `2026-12-27` |
 | `openMF/web-app` | [#4821 WEB-1954: Guard dialog dismiss results in RecurringDepositsAccountChargesStepComponent](https://github.com/openMF/web-app/pull/4821) | `2026-12-27` |
 | `fossasia/visdom` | [#2393 fix(server): ignore malformed or non-object socket messages in on_message](https://github.com/fossasia/visdom/pull/2393) | `2026-12-27` |
-| `openMF/web-app` | [#4809 WEB-1939: Guard dialog dismiss results in EntityNotesTabComponent](https://github.com/openMF/web-app/pull/4809) | `2026-12-27` |
-| `openMF/web-app` | [#4804 WEB-1938: Guard dialog dismiss results in fixed deposit ChargesTabComponent](https://github.com/openMF/web-app/pull/4804) | `2026-12-27` |
-| `openMF/web-app` | [#4788 WEB-1925: Handle null and undefined values in Commons.dynamicSort](https://github.com/openMF/web-app/pull/4788) | `2026-12-26` |
-| `openMF/web-app` | [#4772 WEB-1912: Handle null and empty string in rangeValidator](https://github.com/openMF/web-app/pull/4772) | `2026-12-26` |
-| `openMF/web-app` | [#4752 WEB-1888: Invalidate FindPipe lookup cache on in-place array mutations](https://github.com/openMF/web-app/pull/4752) | `2026-12-26` |
 
 <p align="center"><sub><a href="https://github.com/search?q=author%3AVanshGarg1403+is%3Apr+is%3Amerged&type=pullrequests">View all merged PRs on GitHub →</a></sub></p>
 <!-- MERGED_PRS_END -->
