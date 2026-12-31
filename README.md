@@ -68,6 +68,8 @@ status: "learning, building, shipping"
 <!-- MERGED_PRS_START -->
 | Repo | PR | Merged |
 | :--- | :--- | :---: |
+| `fossasia/visdom` | [#2581 fix(client): treat None xmin/xmax bounds as unset in _surface()](https://github.com/fossasia/visdom/pull/2581) | `2026-12-30` |
+| `fossasia/visdom` | [#2611 fix(client): treat None numbins as unset in histogram()](https://github.com/fossasia/visdom/pull/2611) | `2026-12-30` |
 | `openMF/web-app` | [#4930 WEB-2069: Guard JSON.parse storage reads in AuthenticationService](https://github.com/openMF/web-app/pull/4930) | `2026-12-29` |
 | `ritankarsaha/AgentReplay` | [#186 feat: add tool sandbox mode for replay (#157)](https://github.com/ritankarsaha/AgentReplay/pull/186) | `2026-12-29` |
 | `openMF/web-app` | [#4921 WEB-2011: Reuse downloadBlob and guard empty responses in ViewBulkImportComponent](https://github.com/openMF/web-app/pull/4921) | `2026-12-29` |
@@ -81,8 +83,6 @@ status: "learning, building, shipping"
 | `openMF/web-app` | [#4847 WEB-1975: Fix Dates.language fallback for missing or malformed mifosXLanguage](https://github.com/openMF/web-app/pull/4847) | `2026-12-28` |
 | `openMF/web-app` | [#4839 WEB-1972: Guard dialog dismiss results in CreateTaxGroupComponent](https://github.com/openMF/web-app/pull/4839) | `2026-12-28` |
 | `openMF/web-app` | [#4830 WEB-1953: Guard dialog dismiss results in ShareProductMarketPriceStepComponent](https://github.com/openMF/web-app/pull/4830) | `2026-12-27` |
-| `openMF/web-app` | [#4821 WEB-1954: Guard dialog dismiss results in RecurringDepositsAccountChargesStepComponent](https://github.com/openMF/web-app/pull/4821) | `2026-12-27` |
-| `fossasia/visdom` | [#2393 fix(server): ignore malformed or non-object socket messages in on_message](https://github.com/fossasia/visdom/pull/2393) | `2026-12-27` |
 
 <p align="center"><sub><a href="https://github.com/search?q=author%3AVanshGarg1403+is%3Apr+is%3Amerged&type=pullrequests">View all merged PRs on GitHub →</a></sub></p>
 <!-- MERGED_PRS_END -->
