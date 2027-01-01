@@ -68,6 +68,8 @@ status: "learning, building, shipping"
 <!-- MERGED_PRS_START -->
 | Repo | PR | Merged |
 | :--- | :--- | :---: |
+| `fossasia/visdom` | [#2672 fix(client): validate padding in images()](https://github.com/fossasia/visdom/pull/2672) | `2026-12-31` |
+| `openMF/web-app` | [#5030 WEB-2190: Guard dialog dismiss results in Organization setup wizard dialogs](https://github.com/openMF/web-app/pull/5030) | `2026-12-31` |
 | `fossasia/visdom` | [#2581 fix(client): treat None xmin/xmax bounds as unset in _surface()](https://github.com/fossasia/visdom/pull/2581) | `2026-12-30` |
 | `fossasia/visdom` | [#2611 fix(client): treat None numbins as unset in histogram()](https://github.com/fossasia/visdom/pull/2611) | `2026-12-30` |
 | `openMF/web-app` | [#4930 WEB-2069: Guard JSON.parse storage reads in AuthenticationService](https://github.com/openMF/web-app/pull/4930) | `2026-12-29` |
@@ -81,8 +83,6 @@ status: "learning, building, shipping"
 | `openMF/web-app` | [#4854 WEB-1982: Remove dead nestedMessage block and preserve top-level message in ErrorHandlerInterceptor](https://github.com/openMF/web-app/pull/4854) | `2026-12-28` |
 | `fossasia/visdom` | [#2499 fix(client): handle size-1 inputs in violin()](https://github.com/fossasia/visdom/pull/2499) | `2026-12-28` |
 | `openMF/web-app` | [#4847 WEB-1975: Fix Dates.language fallback for missing or malformed mifosXLanguage](https://github.com/openMF/web-app/pull/4847) | `2026-12-28` |
-| `openMF/web-app` | [#4839 WEB-1972: Guard dialog dismiss results in CreateTaxGroupComponent](https://github.com/openMF/web-app/pull/4839) | `2026-12-28` |
-| `openMF/web-app` | [#4830 WEB-1953: Guard dialog dismiss results in ShareProductMarketPriceStepComponent](https://github.com/openMF/web-app/pull/4830) | `2026-12-27` |
 
 <p align="center"><sub><a href="https://github.com/search?q=author%3AVanshGarg1403+is%3Apr+is%3Amerged&type=pullrequests">View all merged PRs on GitHub →</a></sub></p>
 <!-- MERGED_PRS_END -->
